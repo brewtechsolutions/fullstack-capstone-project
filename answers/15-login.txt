@@ -1,9 +1,0 @@
-curl -4 -s -X POST -H "Content-Type: application/json" -d '{"username":"wesley","password":"brewtech"}' http://localhost:3000/api/auth/login
-
-{
-    "message": "Login successful",
-    "user": {
-        "username": "wesley"
-    },
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Indlc2xleSIsImlhdCI6MTc5Njc3MjM4NywiZXhwIjoxNzk2Nzc5NTg3fQ.yOuPSQru2HioFSazNW8sy-6rP0Wb9bQVN0zD411eGdg"
-}
