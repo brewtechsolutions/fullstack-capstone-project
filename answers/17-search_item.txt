@@ -1,0 +1,41 @@
+curl -4 -s "http://localhost:3000/api/search?category=Hands"
+
+[
+    {
+        "_id": "6b18916300644f638a30fdaf",
+        "id": 10,
+        "name": "Rose & Citrus Hand Cream",
+        "category": "Hands",
+        "price": 14,
+        "description": "A nourishing hand cream with rose and citrus oils, 100ml.",
+        "image": "https://raw.githubusercontent.com/brewtechsolutions/fullstack-capstone-project/main/frontend/public/images/hand-cream.png",
+        "reviews": [
+            {
+                "user": "mia",
+                "rating": 5,
+                "comment": "Lovely scent and my hands feel great after using it"
+            },
+            {
+                "user": "noah",
+                "rating": 5,
+                "comment": "A really thoughtful gift, the packaging is lovely"
+            }
+        ]
+    },
+    {
+        "_id": "6b18916300644f638a30fdb0",
+        "id": 11,
+        "name": "Rosewater Facial Mist",
+        "category": "Hands",
+        "price": 16.5,
+        "description": "A refreshing rosewater mist for hands and face.",
+        "image": "https://raw.githubusercontent.com/brewtechsolutions/fullstack-capstone-project/main/frontend/public/images/facial-mist.png",
+        "reviews": [
+            {
+                "user": "olive",
+                "rating": 4,
+                "comment": "Very refreshing, my skin loves it"
+            }
+        ]
+    }
+]
