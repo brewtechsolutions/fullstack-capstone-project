@@ -100,6 +100,12 @@ body {
   color: #17182a;
 }
 
+/* Wins over the generic `.site-nav a` colour so the button label stays legible. */
+.site-nav a.button-small,
+.site-nav a.button-small:hover {
+  color: #17182a;
+}
+
 .landing {
   flex: 1;
 }
