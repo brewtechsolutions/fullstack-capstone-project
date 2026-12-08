@@ -18,6 +18,21 @@ app.use(searchRoutes);
 // Mount the authentication routes: POST /api/auth/register and POST /api/auth/login
 app.use(authRoutes);
 
+app.get('/api', (req, res) => {
+  res.status(200).json({
+    service: 'fullstack-capstone-server',
+    endpoints: [
+      'GET /api/gifts',
+      'GET /api/gifts/:id',
+      'GET /api/search?category=',
+      'GET /api/search/keyword?q=',
+      'POST /api/auth/register',
+      'POST /api/auth/login',
+      'GET /api/health',
+    ],
+  });
+});
+
 app.get('/api/health', (req, res) => {
   res.status(200).json({ status: 'ok', service: 'fullstack-capstone-server' });
 });
